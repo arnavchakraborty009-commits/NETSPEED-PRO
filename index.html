@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080e1c">
+  <meta name="description" content="NETSPEED PRO - Professional Internet Speed Test">
+  <title>NETSPEED PRO | Internet Speed Test</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#" class="brand">
+    <span class="brand-icon">N</span>
+    <span>NETSPEED <b>PRO</b></span>
+  </a>
+  <div class="nav-right">
+    <span class="live-dot"></span>
+    <span class="online-text">SYSTEM ONLINE</span>
+    <button id="themeToggle" class="theme-btn">☼</button>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <div class="eyebrow">
+      <span></span> INTERNET PERFORMANCE TEST
+    </div>
+    <h1>Test your internet<br><span>speed instantly.</span></h1>
+    <p>Discover your real connection performance with NETSPEED PRO.</p>
+  </section>
+
+  <section class="test-card">
+
+    <div class="card-top">
+      <div>
+        <span class="small-label">YOUR CONNECTION</span>
+        <h2>Speed Test</h2>
+      </div>
+      <span class="status-badge" id="status">READY</span>
+    </div>
+
+    <div class="speed-area">
+      <div class="speed-ring">
+        <div class="ring-inner">
+          <span class="speed-number" id="speed">0.00</span>
+          <span class="speed-unit">Mbps</span>
+          <span class="speed-label" id="speedLabel">READY TO TEST</span>
+        </div>
+      </div>
+    </div>
+
+    <button id="startBtn" class="start-btn">
+      <span>▶</span> START SPEED TEST
+    </button>
+
+    <p class="test-message" id="message">Press the button to begin your test.</p>
+
+    <div class="metrics">
+      <div class="metric">
+        <div class="metric-icon download">↓</div>
+        <span class="metric-title">DOWNLOAD</span>
+        <strong id="download">--</strong>
+        <small>Mbps</small>
+      </div>
+
+      <div class="metric">
+        <div class="metric-icon upload">↑</div>
+        <span class="metric-title">UPLOAD</span>
+        <strong id="upload">--</strong>
+        <small>Mbps</small>
+      </div>
+
+      <div class="metric">
+        <div class="metric-icon ping">◷</div>
+        <span class="metric-title">PING</span>
+        <strong id="ping">--</strong>
+        <small>ms</small>
+      </div>
+
+      <div class="metric">
+        <div class="metric-icon jitter">〰</div>
+        <span class="metric-title">JITTER</span>
+        <strong id="jitter">--</strong>
+        <small>ms</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="info-section">
+    <div class="section-heading">
+      <span>CONNECTION DETAILS</span>
+      <span class="detail-line"></span>
+    </div>
+    <div class="info-card">
+      <div><span>Connection status</span><b id="connection">Checking...</b></div>
+      <div><span>Network type</span><b id="network">Detecting...</b></div>
+      <div><span>Test server</span><b>Automatic</b></div>
+    </div>
+  </section>
+
+  <section class="info-section">
+    <div class="section-heading">
+      <section class="info-section health-section">
+  <div class="section-heading">
+    <span>CONNECTION HEALTH</span>
+    <span class="detail-line"></span>
+  </div>
+  <div class="health-card" id="healthCard" data-health="unknown">
+    <div class="health-top">
+      <div class="health-icon" id="healthIcon">✦</div>
+      <div class="health-copy">
+        <span class="health-kicker">YOUR NETWORK CONDITION</span>
+        <h3 id="healthTitle">Waiting for test</h3>
+        <p id="healthDescription">Run a speed test to analyze your connection.</p>
+      </div>
+      <div class="health-score" id="healthScore">--<small>/100</small></div>
+    </div>
+    <div class="health-track"><span id="healthBar"></span></div>
+    <div class="health-foot">
+      <span>CONNECTION QUALITY</span>
+      <b id="healthStatus">NOT TESTED</b>
+    </div>
+  </div>
+</section>
+
+<span>RECENT TEST HISTORY</span>
+      <span class="detail-line"></span>
+    </div>
+    <div class="history-card" id="history">
+      <div class="empty-history">Your test history will appear here.</div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="brand footer-brand">
+      <span class="brand-icon">N</span>
+      <span>NETSPEED <b>PRO</b></span>
+    </div>
+    <p>Professional Internet Performance Testing</p>
+    <small>© 2026 NETSPEED PRO. All rights reserved.</small>
+  </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
